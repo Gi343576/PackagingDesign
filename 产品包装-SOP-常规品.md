@@ -90,7 +90,7 @@
 - 如果，是多个装，先体现单件规格，再体现数量
     - 如，*15.6 fl oz (460 mL) per cup · 150 PCS*
 
-# 产品信息 PRODUCT INFORMATION（🌟含产品材质 Material）
+# 产品信息 PRODUCT INFORMATION
 
 ## 以供应商提供的规格类型为准
 
