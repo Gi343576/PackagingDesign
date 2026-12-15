@@ -92,11 +92,9 @@
 
 # 产品信息 PRODUCT INFORMATION（🌟含产品材质 Material）
 
-## 规格通用规范
+## 以供应商提供的规格类型为准
 
-- 产品-规格规范.md：https://github.com/Gi343576/PackagingDesign/blob/541ff5603d1f6456edf2c2a6c83e853e584b778e/%E4%BA%A7%E5%93%81-%E8%A7%84%E6%A0%BC%E8%A7%84%E8%8C%83.md
-
-## 规格标注规范【材质、规格，不能错】
+## 常见规格
 
 - Product Name:
 - Material:
@@ -112,9 +110,21 @@
     - 100 PCS
 - Ingredient:
 - Suitable for:
+    - 仅：供应商材料出现时
     - Home, Travel, and Hotel Stays
+- Storage
+- Production Date
+    - 仅：供应商材料出现时
+    - 常用描述：*See On Package*
+- Shelf Life
+    - 仅：供应商材料出现时
+    - 如，*5 Years*
 
 ## 冗余：封面规范，依旧记录在产品信息中
+
+## 规格通用规范
+
+- 产品-规格规范.md：https://github.com/Gi343576/PackagingDesign/blob/541ff5603d1f6456edf2c2a6c83e853e584b778e/%E4%BA%A7%E5%93%81-%E8%A7%84%E6%A0%BC%E8%A7%84%E8%8C%83.md
 
 ## 可选：电器类常见信息 Electrical Ratings
 
@@ -138,16 +148,6 @@ Temperature Range: -20°C to 120°C”（适用温度范围：-20℃至120℃）
 ```
 “High temperature resistance up to 250°C, suitable for oven use.”（耐高温可达250℃，适用于烤箱。）
 ```
-
-# 生产日期 Production Date（仅：非耐用品）
-
-- 如果参考包装有，就写
-- 常用描述：*See On Package*
-
-# 保质期 Shelf Life（仅：非耐用品）
-
-- 如果参考包装有，就写
-- 如，*5 Years*
 
 # 警示语 WARNING
 
