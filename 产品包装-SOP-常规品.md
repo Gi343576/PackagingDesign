@@ -114,6 +114,8 @@
 - Suitable for:
     - Home, Travel, and Hotel Stays
 
+## 冗余：封面规范，依旧记录在产品信息中
+
 ## 可选：电器类常见信息 Electrical Ratings
 
 ```
