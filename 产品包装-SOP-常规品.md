@@ -126,29 +126,6 @@
 
 - 产品-规格规范.md：https://github.com/Gi343576/PackagingDesign/blob/541ff5603d1f6456edf2c2a6c83e853e584b778e/%E4%BA%A7%E5%93%81-%E8%A7%84%E6%A0%BC%E8%A7%84%E8%8C%83.md
 
-## 可选：电器类常见信息 Electrical Ratings
-
-```
-电压
-功率
-转速
-电池容量
-吸力
-```
-
-## 可选：适用温度范围 Temperature Range
-
-```
-食品/塑料容器：
-Temperature Range: -20°C to 120°C”（适用温度范围：-20℃至120℃）
-```
-
-## 可选：耐热性说明 Temperature Resistance
-
-```
-“High temperature resistance up to 250°C, suitable for oven use.”（耐高温可达250℃，适用于烤箱。）
-```
-
 # 警示语 WARNING
 
 ## 塑料包装袋窒息警示 (Suffocation Warning)
