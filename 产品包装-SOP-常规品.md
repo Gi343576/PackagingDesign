@@ -128,24 +128,33 @@
 
 # 警示语 WARNING
 
-## 塑料包装袋窒息警示 (Suffocation Warning)
+## 塑料袋窒息警示 (Suffocation Warning)
 
-- 适用范围
-    - 开口周长大于 5 英寸（约 13 厘米）的塑料袋
-- 标准版提示
-    - ⚠ WARNING: To avoid danger of suffocation, keep this plastic bag away from babies and children. Do not use this bag in cribs, beds, carriages, or playpens. This bag is not a toy.
-- 简短版提示
-    - ⚠ WARNING: Suffocation hazard. Keep plastic bag away from infants and children. Not a toy.
+- 使用条件：同时满足以下 2 条
+    - 塑料袋平均厚度：小于 0.001 英寸，即 0.0254 mm，约 2.54 丝
+    - 塑料袋尺寸：开口面积大于 161.29 cm²，或容量大于 2.05 L
+
+```
+# 标准版提示
+
+⚠ WARNING: To avoid danger of suffocation, keep this plastic bag away from babies and children. Do not use this bag in cribs, beds, carriages, or playpens. This bag is not a toy.
+
+# 简短版提示
+
+⚠ WARNING: Suffocation hazard. Keep plastic bag away from infants and children. Not a toy.
+```
 
 ## 小部件窒息风险 (Choking Hazard - Small Parts)
 
-## Prop 65：提示模板
+## Prop 65
+
+### 提示模板
 
 - ⚠ WARNING: Cancer and Reproductive Harm‑ www.P65Warnings.ca.gov
 - ⚠ WARNING: To avoid danger of suffocation, keep this plastic bag away from babies and children. Do not use this bag in cribs, beds, carriages, or playpens. This bag is not a toy.
 - Hand‑wash only. Do not bleach. Air‑dry only. Do not iron. Do not dry‑clean.
 
-## Prop 65：高频产品
+### 高频产品
 
 - 陶瓷餐具、陶瓷碗盘、马克杯
     - 釉料里面铅、镉风险最高，最容易被打假
@@ -159,7 +168,7 @@
     - 染料、阻燃剂、甲醛类物质
 - 电子电器、电池、工具、橡胶制品、箱包鞋子、化妆品
 
-## Prop 65：不用印的场景
+### 不用印的场景
 
 - 产品经过第三方检测，所有部件全部低于安全阈值
     - 拿到检测报告留存
